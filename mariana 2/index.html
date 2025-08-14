@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mariana | Universo das Séries</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500&family=Montserrat&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="topo">
+    <div class="container">
+      <h1>🎬 Mariana</h1>
+      <nav>
+        <ul class="menu">
+          <li><a href="#destaques">Destaques</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h2>As Melhores Séries do Multiverso</h2>
+      <p>Descubra, reviva e compartilhe emoções de todas as galáxias do streaming!</p>
+      <a href="#destaques" class="btn">Explorar</a>
+    </div>
+  </section>
+
+  <main class="container">
+    <section id="destaques" class="series">
+      <h2>Séries em Destaque</h2>
+      <div class="grid">
+        <div class="card" onclick="mostrarDetalhes('dark')">
+          <img src="https://upload.wikimedia.org/wikipedia/pt/2/2e/DarkNetflixPoster.jpg" alt="Dark">
+          <div class="info">
+            <h3>Dark</h3>
+            <p>Uma viagem no tempo que bagunça a mente e o coração.</p>
+          </div>
+        </div>
+
+        <div class="card" onclick="mostrarDetalhes('breaking')">
+          <img src="https://upload.wikimedia.org/wikipedia/en/6/61/Breaking_Bad_title_card.png" alt="Breaking Bad">
+          <div class="info">
+            <h3>Breaking Bad</h3>
+            <p>De professor a criminoso. Uma série de transformação e tensão.</p>
+          </div>
+        </div>
+
+        <div class="card" onclick="mostrarDetalhes('wandavision')">
+          <img src="https://upload.wikimedia.org/wikipedia/pt/2/2e/WandaVision_poster.jpg" alt="Wandavision">
+          <div class="info">
+            <h3>WandaVision</h3>
+            <p>Realidade distorcida, magia e sitcoms que viraram fenômeno.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="detalhes" class="detalhes">
+      <h2 id="titulo-detalhe"></h2>
+      <p id="descricao-detalhe"></p>
+    </section>
+
+    <section id="sobre" class="sobre">
+      <h2>Sobre Mariana</h2>
+      <p>Amante de séries, café e noites sem dormir por causa de maratonas. Este espaço é uma carta de amor às histórias que nos prendem e nos fazem refletir.</p>
+    </section>
+
+    <section id="contato" class="contato">
+      <h2>Contato</h2>
+      <form>
+        <input type="text" placeholder="Seu nome" required />
+        <input type="email" placeholder="Seu e-mail" required />
+        <textarea placeholder="Sua mensagem" required></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>&copy; 2025 Mariana • Universo das Séries 🌌</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
